@@ -1,0 +1,29 @@
+Mods: {
+	soulforged: {
+		Configs: {
+			SoulforgedConfig: {
+				DisplayName: Soulforged Settings
+
+				XpMultiplier: {
+					Label: XP Multiplier
+					Tooltip: Scales how much XP weapons earn per kill.
+				}
+
+				ShowLevelUpEffects: {
+					Label: Level-Up & Aura Effects
+					Tooltip: Show sound, sparks, floating rank text, and Rank 5/10 weapon aura.
+				}
+
+				ShowXpPopup: {
+					Label: Floating XP Text
+					Tooltip: Show small +XP numbers when killing enemies.
+				}
+
+				VanillaOnly: {
+					Label: Vanilla Weapons Only
+					Tooltip: When enabled, only vanilla Terraria weapons can level up.
+				}
+			}
+		}
+	}
+}
