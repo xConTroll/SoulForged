@@ -1,0 +1,19 @@
+{
+  "uid": "a8f3e21c-6d4b-4c9a-9f12-3b7e5c0d41a9",
+  "id": "soulforged",
+  "name": "Soulforged",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "TheConTroll",
+      "role": "Creator"
+    }
+  ],
+  "type": "mod",
+  "category": "Gameplay",
+  "summary": "Level up your weapons up to Rank 10 as you fight, unlocking damage, crit, and speed bonuses.",
+  "license": "MIT",
+  "updated": "2026-12-19",
+  "blVersion": 3,
+  "dependencies": []
+}
